@@ -2,9 +2,9 @@
 
 ## Group Members
 
-Sam Hill (123456789) - samhilleatsdirt89
-Sally Student (987654321) - mybroeatsdirt21
-Samantha Hill (12365544) - Ihaveadysfunctionalfamily56
+* Sam Hill (123456789) - samhilleatsdirt89
+* Sally Student (987654321) - mybroeatsdirt21
+* Samantha Hill (12365544) - Ihaveadysfunctionalfamily56
 
 ## Project Introduction
 
