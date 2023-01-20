@@ -1,0 +1,3 @@
+# CSTP 1304 Group Project
+
+What is Lorem Ipsum? Simply put, loremipsum is dummy text that occupies the space where the real content should be. If you are designing an online business such as a blog and you do not have content already, you use a lorem ipsum generator to create...
